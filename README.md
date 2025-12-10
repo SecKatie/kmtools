@@ -29,7 +29,7 @@ lola install kmtools -s project ./my-project
 | **piper** | Local neural text-to-speech with natural sounding voices |
 | **mermaid** | Generate diagrams from code using mermaid-cli (20+ diagram types) |
 | **jira-cli** | Non-interactive Jira ticket management from the command line |
-| **browser-tools** | Minimal CDP tools for browser automation and web scraping |
+| **jira-wiki** | Jira Wiki Markup (text formatting notation) for descriptions, comments, and text fields |
 | **gh** | GitHub CLI for rulesets, releases, PRs, issues, and repository management |
 
 ## Usage

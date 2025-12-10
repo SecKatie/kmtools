@@ -11,6 +11,7 @@ skills:
 - mermaid
 - jira-cli
 - gh
+- jira-wiki
 
 commands:
 - git-commit
